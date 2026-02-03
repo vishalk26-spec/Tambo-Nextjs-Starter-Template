@@ -84,12 +84,7 @@ A production-ready Next.js template with Tambo AI, Google OAuth, and PostgreSQL.
 
 ### Installation
 
-1. Clone the template:
 
-```bash
-git clone <repository-url>
-cd tambo-nextjs-fullstack-starter
-```
 
 2. Install dependencies:
 
